@@ -24,3 +24,30 @@
   }
 }
 ```
+
+### 2. Find molecular activities occurring within the cytoplasm.
+
+```json
+{
+  "message": {
+    "query_graph": {
+      "nodes": {
+        "n0": {
+          "category": "biolink:BiologicalProcessOrActivity"
+        },
+        "n1": {
+          "category": "biolink:AnatomicalEntity",
+          "id": "GO:0005737"
+        }
+      },
+      "edges": {
+        "e0": {
+          "subject": "n0",
+          "object": "n1",
+          "predicate": "biolink:occurs_in"
+        }
+      }
+    }
+  }
+}
+```
