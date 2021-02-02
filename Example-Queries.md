@@ -1,4 +1,4 @@
-### 1. Find genes or gene products active within the nucleus.
+### 1. Find genes or gene products present in the nucleus.
 
 ```json
 {
