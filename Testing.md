@@ -13,7 +13,7 @@ $ sbt testOnly org.renci.cam.test.QueryServiceTest
 
 ### Running Integration tests
 
-Note that the Integration tests depend on a locally deployed Docker container image of the CAM-KP-API project.  As such, commands to build and deploy an image to a local Docker container are included.
+Note that the Integration tests depend on a locally deployed Docker container image of the CAM-KP-API project.  As such, a command to build and deploy an image to a local Docker container is included.
 
 ```
 $ sbt docker:stage docker:publishLocal
