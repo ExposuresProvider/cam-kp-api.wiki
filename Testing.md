@@ -21,6 +21,10 @@ cam-kp-api$ sbt it:test
 cam-kp-api$ sbt it:testOnly org.renci.cam.it.QueryServiceTest
 ```
 
+### Test Code Coverage
+
+A report showing wow well the Unit tests cover the code can be found in a Code Coverage report here: https://ncats-tangerine.github.io/cam-kp-api/scoverage-report/
+
 ## Testing a Query Message via curl
 
 Write your [TRAPI](https://github.com/NCATSTranslator/ReasonerAPI) formatted query to a file called 'query.json'.  Here is an example of what the contents should resemble:
