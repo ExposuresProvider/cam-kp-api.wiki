@@ -460,7 +460,7 @@ The response should be similar to:
   "status": "Success"
 }
 ```
-**Note: The response above is obtained when the limit is set to 1. This is done here just for demonstration purpose because the full response without any limit is quite large.**
+**Note:** The response above is obtained when the limit is set to 1. This is done here just for demonstration purpose because the full response without any limit is quite large.
 
 ### 2. Find molecular activities occurring within the cytoplasm (GO:0005737).
 
@@ -524,3 +524,5 @@ The response should be similar to:
   }
 }
 ```
+
+### Common Errors
