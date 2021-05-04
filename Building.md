@@ -1,6 +1,6 @@
 ### Building
 
-The CAM-KP-API project is written in Scala.  The build tool used to execute numerous development tasks is the Scala Build Tool (SBT).  
+The CAM-KP-API project is written in Scala.  The build tool used to execute numerous development tasks is the Scala Build Tool ([SBT](https://www.scala-sbt.org/)).  
 
 ## Compiling
 ```
