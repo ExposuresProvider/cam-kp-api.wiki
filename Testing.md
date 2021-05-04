@@ -1,4 +1,4 @@
-## Overview
+## Development Testing
 
 The tests for the CAM-KP-API project have been split in to 2 groups: Unit & Integration.  The Unit tests can be found in https://github.com/NCATS-Tangerine/cam-kp-api/tree/master/src/test/scala & the Integration tests can be found in https://github.com/NCATS-Tangerine/cam-kp-api/tree/master/src/it/scala.   
 
@@ -19,6 +19,43 @@ Note that the Integration tests depend on a locally deployed Docker container im
 $ sbt docker:stage docker:publishLocal
 $ sbt it:test
 $ sbt it:testOnly org.renci.cam.it.QueryServiceTest
+```
+
+## Testing a Query Message via curl
+
+Write your [TRAPI](https://github.com/NCATSTranslator/ReasonerAPI) formatted query to a file called 'query.json'.  Here is an example of what the contents should resemble:
+
+```
+{
+  "message": {
+    "query_graph": {
+      "nodes": {
+        "n0": {
+          "category": "biolink:Gene"
+        },
+        "n1": {
+          "category": "biolink:BiologicalProcess"
+        }
+      },
+      "edges": {
+        "e0": {
+          "predicate": [
+            "biolink:has_participant"
+          ],
+          "subject": "n1",
+          "object": "n0"
+        }
+      }
+    }
+  }
+}
+```
+
+Then, to run that query & then again with a results limit:
+
+```
+$ curl -d @query.json https://stars-app.renci.org/cam-kp/query
+$ curl -d @query.json https://stars-app.renci.org/cam-kp/query?limit=10
 ```
 
 
