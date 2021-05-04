@@ -23,7 +23,7 @@ cam-kp-api$ sbt it:testOnly org.renci.cam.it.QueryServiceTest
 
 ### Test Code Coverage
 
-A report showing wow well the Unit tests cover the code can be found in a Code Coverage report here: https://ncats-tangerine.github.io/cam-kp-api/scoverage-report/
+A report showing how well the Unit tests cover the code can be found in a Code Coverage report here: https://ncats-tangerine.github.io/cam-kp-api/scoverage-report/
 
 ## Testing a Query Message via curl
 
