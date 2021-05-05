@@ -24,6 +24,15 @@
   }
 }
 ```
+
+**curl command for the query above:**
+
+```
+curl -X POST "https://stars-app.renci.org/cam-kp/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"category\":\"biolink:GeneOrGeneProduct\"},\"n1\":{\"category\":\"biolink:AnatomicalEntity\",\"id\":\"GO:0005634\"}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicate\":\"biolink:part_of\"}}}}}"
+```
+
+The 'limit' parameter above is an optional parameter that is not a part of the current TRAPI standards.
+
 The response should be similar to:
 
 ```json
