@@ -25,7 +25,7 @@
 }
 ```
 
-**curl command for the query above:**
+**Curl command for the query above:**
 
 ```
 curl -X POST "https://stars-app.renci.org/cam-kp/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"category\":\"biolink:GeneOrGeneProduct\"},\"n1\":{\"category\":\"biolink:AnatomicalEntity\",\"id\":\"GO:0005634\"}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicate\":\"biolink:part_of\"}}}}}"
@@ -497,6 +497,11 @@ The response should be similar to:
   }
 }
 ```
+**Curl command for the query above:**
+
+```
+curl -X POST "https://stars-app.renci.org/cam-kp/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"category\":\"biolink:BiologicalProcessOrActivity\"},\"n1\":{\"category\":\"biolink:AnatomicalEntity\",\"id\":\"GO:0005737\"}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicate\":\"biolink:occurs_in\"}}}}}"
+```
 
 ### 3. Find genes causally upstream of the activity of ‘GPR35’, specifically occurring within leukocytes (CL:0000738).
 
@@ -532,6 +537,11 @@ The response should be similar to:
     }
   }
 }
+```
+**Curl command for the query above:**
+
+```
+curl -X POST "https://stars-app.renci.org/cam-kp/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"category\":\"biolink:GeneOrGeneProduct\"},\"n1\":{\"category\":\"biolink:GeneOrGeneProduct\",\"id\":\"UniProtKB:Q9HC97\"},\"n2\":{\"category\":\"biolink:AnatomicalEntity\",\"id\":\"CL:0000738\"}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicate\":\"biolink:affects_activity_of\"},\"e1\":{\"subject\":\"n1\",\"object\":\"n2\",\"predicate\":\"biolink:part_of\"}}}}}"
 ```
 
 ### Common Errors
