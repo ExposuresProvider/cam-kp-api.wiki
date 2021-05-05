@@ -66,4 +66,12 @@ $ curl -d @query.json https://stars-app.renci.org/cam-kp/query
 $ curl -d @query.json https://stars-app.renci.org/cam-kp/query?limit=10
 ```
 
+Alternatively, one could execute a curl command to run a sample query against a locally running instance of the project:
+
+```
+$ docker run -p 8080:8080 -d renciorg/cam-kp-api:0.1
+$ curl -d @query.json http://localhost:8080/query?limit=10
+```
+
+
 
