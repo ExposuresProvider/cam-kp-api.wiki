@@ -1,6 +1,6 @@
 ## Development Testing
 
-The tests for the CAM-KP-API project have been split in to 2 groups: Unit & Integration.  The Unit tests can be found in https://github.com/NCATS-Tangerine/cam-kp-api/tree/master/src/test/scala & the Integration tests can be found in https://github.com/NCATS-Tangerine/cam-kp-api/tree/master/src/it/scala.   
+The tests for the CAM-KP-API project have been split in to 2 groups: Unit & Integration.  The Unit tests can be found in https://github.com/NCATS-Tangerine/cam-kp-api/tree/master/src/test/scala & the Integration tests can be found in https://github.com/NCATS-Tangerine/cam-kp-api/tree/master/src/it/scala.  The primary difference between Unit & Integration tests is that Unit tests are intended to test parts of the code that do not make calls out other services (eg, getting Biolink data, RESTful calls to the Blazegraph datastore, etc), whereas the Integration tests do.
 
 ### CI Testing
 
