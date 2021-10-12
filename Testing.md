@@ -4,7 +4,7 @@ The tests for the CAM-KP-API project have been split in to 2 groups: Unit & Inte
 
 ### CI Testing
 
-The CAM-KP-API project is currently configured to run the included Unit tests via Travis.
+The CAM-KP-API project is currently configured to run the included Unit tests via a Github Action found [here](https://github.com/NCATS-Tangerine/cam-kp-api/actions/workflows/scala.yml).  A refined set of Integration Tests are also run via a Github Action found [here](https://github.com/NCATS-Tangerine/cam-kp-api/actions/workflows/scala.yml).  The Integration Tests used with a Github Action go further than the other standard Integration Tests insomuch as they specify a specific identifier in the TRAPI query and assert that the results match.  
 
 ### Running Unit tests
 
