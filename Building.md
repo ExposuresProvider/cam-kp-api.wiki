@@ -18,6 +18,19 @@ cam-kp-api$ sbt docker:stage docker:publishLocal
 ```
 cam-kp-api$ docker run -p 8080:8080 -it renciorg/cam-kp-api:0.1
 ```
-
 Note that the version used in these examples may not reflect the latest build version.
 
+## Deployment to Kubernetes
+The following will build a Docker image with the specified version/tag & push it to hub.docker.com.
+```
+sbt 'set version := "0.1-trapi-1.2"' docker:stage docker:publish
+```
+
+The Helm Chart templates are located here: https://github.com/helxplatform/translator-devops/tree/develop/helm/cam-kp-api
+
+To deploy to the 'translator-dev' namespace on the RENCI Sterling Kubernetes cluster:
+```
+KUBECONFIG=/home/jdr0887/.kube/kubeconfig-sterling-jdr0887-jdr0887 helm upgrade --install --debug -n translator-dev -f /home/jdr0887/cam-kp-api-dev-values.yaml cam-kp-api-dev helm/cam-kp-api/
+```
+
+If the cam-kp-api-dev Pod already exists (meaning you already ran the above command) & you want to deploy a new version straight from Docker, just delete the Pod & Kubernetes will grab the configured version from Docker Hub.
