@@ -5,8 +5,15 @@ The CAM-KP-API project is written in Scala.  The build tool used to execute nume
 ## Compiling
 ```
 cam-kp-api$ sbt compile
-cam-kp-api$ sbt test:compile
-cam-kp-api$ sbt it:compile
+cam-kp-api$ sbt Test/compile
+cam-kp-api$ sbt IntegrationTest/compile
+```
+
+## Testing
+
+```
+cam-kp-api$ sbt test
+cam-kp-api$ sbt IntegrationTest/test
 ```
 
 ## Deploying to a local Docker container
