@@ -14,14 +14,12 @@ cam-kp-api$ sbt IntegrationTest/compile
 cam-kp-api$ sbt docker:stage docker:publishLocal
 ```
 
-## Testing
+## [[Testing]]
 
 ```
 cam-kp-api$ sbt test
 cam-kp-api$ sbt IntegrationTest/test
 ```
-
-(As of May 17, 2022, there appears to be a problem downloading the [`ryuk`](https://hub.docker.com/r/testcontainers/ryuk) container from Docker. You can download it yourself by running `docker -D pull testcontainers/ryuk:0.3.3` from the command line.)
 
 ## Running from a local Docker container
 ```
