@@ -12,6 +12,7 @@ cam-kp-api$ sbt IntegrationTest/compile
 ## Deploying to a local Docker container
 ```
 cam-kp-api$ sbt docker:stage docker:publishLocal
+cam-kp-api$ CAM_KP_LOG_LEVEL=debug sbt docker:stage docker:publishLocal
 ```
 
 ## [[Testing]]
