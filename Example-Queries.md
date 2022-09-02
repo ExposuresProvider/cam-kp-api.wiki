@@ -28,7 +28,7 @@
 **Curl command for the query above:**
 
 ```
-curl -X POST "https://cam-kp-api-dev.renci.org/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"categories\":[\"biolink:GeneOrGeneProduct\"]},\"n1\":{\"categories\":[\"biolink:AnatomicalEntity\"],\"ids\":[\"GO:0005634\"]}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicates\":[\"biolink:part_of\"]}}}}}"
+curl -X POST "https://cam-kp-api.renci.org/1.3.0/query?limit=10" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"categories\":[\"biolink:GeneOrGeneProduct\"]},\"n1\":{\"categories\":[\"biolink:AnatomicalEntity\"],\"ids\":[\"GO:0005634\"]}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicates\":[\"biolink:part_of\"]}}}}}"
 ```
 
 The 'limit' parameter above is an optional parameter that is not a part of the current TRAPI standards.
@@ -7595,7 +7595,7 @@ The response should be similar to:
 **Curl command for the query above:**
 
 ```
-curl -X POST "https://cam-kp-api-dev.renci.org/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"categories\":[\"biolink:BiologicalProcessOrActivity\"]},\"n1\":{\"categories\":[\"biolink:AnatomicalEntity\"],\"ids\":[\"GO:0005737\"]}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicates\":[\"biolink:occurs_in\"]}}}}}"
+curl -X POST "https://cam-kp-api.renci.org/1.3.0/query?limit=10" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"categories\":[\"biolink:BiologicalProcessOrActivity\"]},\"n1\":{\"categories\":[\"biolink:AnatomicalEntity\"],\"ids\":[\"GO:0005737\"]}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicates\":[\"biolink:occurs_in\"]}}}}}"
 ```
 
 ### 3. Find genes causally upstream of the activity of ‘GPR35’, specifically occurring within leukocytes (CL:0000738).
@@ -7636,5 +7636,5 @@ curl -X POST "https://cam-kp-api-dev.renci.org/query?limit=1" -H  "accept: appli
 **Curl command for the query above:**
 
 ```
-curl -X POST "https://cam-kp-api-dev.renci.org/query?limit=1" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"categories\":[\"biolink:GeneOrGeneProduct\"]},\"n1\":{\"categories\":[\"biolink:GeneOrGeneProduct\"],\"ids\":[\"UniProtKB:Q9HC97\"]},\"n2\":{\"categories\":[\"biolink:AnatomicalEntity\"],\"ids\":[\"CL:0000738\"]}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicates\":[\"biolink:affects_activity_of\"]},\"e1\":{\"subject\":\"n1\",\"object\":\"n2\",\"predicates\":[\"biolink:part_of\"]}}}}}"
+curl -X POST "https://cam-kp-api.renci.org/1.3.0/query?limit=10" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"message\":{\"query_graph\":{\"nodes\":{\"n0\":{\"categories\":[\"biolink:GeneOrGeneProduct\"]},\"n1\":{\"categories\":[\"biolink:GeneOrGeneProduct\"],\"ids\":[\"UniProtKB:Q9HC97\"]},\"n2\":{\"categories\":[\"biolink:AnatomicalEntity\"],\"ids\":[\"CL:0000738\"]}},\"edges\":{\"e0\":{\"subject\":\"n0\",\"object\":\"n1\",\"predicates\":[\"biolink:affects_activity_of\"]},\"e1\":{\"subject\":\"n1\",\"object\":\"n2\",\"predicates\":[\"biolink:part_of\"]}}}}}"
 ```
