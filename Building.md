@@ -29,9 +29,13 @@ cam-kp-api$ docker run -p 8080:8080 -it renciorg/cam-kp-api:0.1
 Note that the version used in these examples may not reflect the latest build version.
 
 ## Deployment to Kubernetes
+Before deploying, the version number of cam-kp-api needs to be updated in:
+1. build.sbt
+2. application.conf
+
 The following will build a Docker image with the specified version/tag & push it to hub.docker.com.
 ```
-sbt 'set version := "0.1-trapi-1.2"' docker:stage docker:publish
+sbt 'set version := "0.2-trapi-1.3"' docker:stage docker:publish
 ```
 
 The Helm Chart templates are located here: https://github.com/helxplatform/translator-devops/tree/develop/helm/cam-kp-api
